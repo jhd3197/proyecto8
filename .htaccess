@@ -1,0 +1,19 @@
+DirectoryIndex index.php
+DirectoryIndex index.php inicio.html index.php index.html
+
+# Activar RewriteEngine
+RewriteEngine on
+RewriteBase /
+RewriteCond %{SCRIPT_FILENAME} !-d
+RewriteCond %{SCRIPT_FILENAME} !-f
+ 
+# Reescribir la URL solicitada por el usuario
+#   Entrada:  clientes/NOMBRE/
+#   Salida: clientes.php?id=NOMBRE
+RewriteRule ^0z2rg5&a3/&524a4791/&>vbq1/&631842a1<&/as1>&vav/(\w+)/?$ video.php?v=$1
+RewriteRule ^fz4rg&1sa/&a4sfg67g5/&>a1g6/&9856124g<&/bg4>&acv/(\w+)/?$ videoss.php?v=$1
+RewriteRule ^15h1359&l/&59fhv47ah/&wa>h5a/&561349ac<&/br1>&vlx/(\w+)/?$ videoss.php?v=$1
+RewriteRule ^IN&/(\w+)/?$ index.php
+
+ErrorDocument 404: "La pagina que ha solicitado no existe"
+ErrorDocument 403: "No tiene permiso para acceder a esta pagina"
