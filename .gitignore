@@ -1,0 +1,10 @@
+# OS / editor cruft
+Thumbs.db
+desktop.ini
+.DS_Store
+*~
+
+# Local PHP / server config that may hold credentials
+# (kept tracked here intentionally as historical artifacts — they ship with
+#  empty placeholder values, so nothing secret is committed)
+_setup.sh
